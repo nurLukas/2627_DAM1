@@ -12,5 +12,5 @@
 	}
 	
 	// Cuando hayas acabado, cierra la conexion
-	$conexion->close();
+	$conexion->close(); 
 ?>
