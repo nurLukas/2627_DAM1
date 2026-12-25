@@ -1,0 +1,15 @@
+classDiagram
+	class LineaPedido {
+		+int id
+		+String producto
+		+int cantidad
+		+int pedido_id
+	}
+	
+	class Pedido {
+		+int id
+		+String fecha
+		+int numero_de_pedido
+	}
+	
+	Cliente "1" --> "0..*" Pedido : realiza 
