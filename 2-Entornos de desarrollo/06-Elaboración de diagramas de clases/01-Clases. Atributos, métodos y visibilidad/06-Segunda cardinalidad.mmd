@@ -1,0 +1,23 @@
+classDiagram
+	class Producto {
+		+int id
+		+String nombre
+		+int precio
+	}
+	
+	class LineaPedido {
+		+int id
+		+int producto_id
+		+int cantidad
+		+int pedido_id
+	}
+	
+	Class Pedido {
+		+int id
+		+String fecha
+		+int numero_de_pedido
+	}
+	
+	Pedido "1" --> "n" LineaPedido : realiza
+	LineaPedido "1" --> "1" Producto : contiene
+	

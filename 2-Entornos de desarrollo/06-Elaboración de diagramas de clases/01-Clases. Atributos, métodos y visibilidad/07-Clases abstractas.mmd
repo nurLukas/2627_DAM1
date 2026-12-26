@@ -1,0 +1,21 @@
+ClassDiagram
+	class Animal{
+		<<abstract>>
+		+comer() float
+	}
+	
+	class Perro {
+		-int id
+		-String nombre
+		-calcularArea() float
+		+dibujar() void
+	}
+	
+	class Caniche {
+		-int id
+		-String nombre
+		+calcularArea() float
+		+dibujar() void
+	}
+	Animal <|.. Perro
+	Perro <|-- Caniche

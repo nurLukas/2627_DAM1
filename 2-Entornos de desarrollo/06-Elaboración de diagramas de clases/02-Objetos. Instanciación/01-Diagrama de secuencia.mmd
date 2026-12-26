@@ -1,0 +1,12 @@
+sequenceDiagram
+	actor Usuario
+	paticipant Cliente
+	paticipant Servidor
+	participant BaseDeDatos
+	
+	Usuario->>Cliente: Abre una página web
+	Cliente->>Servidor: Se envía fetch
+	Servidor->>BaseDeDatos: Peticion SELECT
+	BaseDeDatos->>Servidor: Devuelve array
+	Servidor->>Cliente: Devuelve JSON
+	Cliente->>Usuario: Pinta en HTML
